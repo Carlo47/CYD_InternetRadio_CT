@@ -57,7 +57,7 @@ channel. I have described how these resistance values are calculated in
 my repository [ESP32Internetradio](https://github.com/Carlo47/ESP32InternetRadio).
 
 MAX98357A<br />
-![img1](images/MAX98357A.png) 
+![img2](images/MAX98357A.png) 
 
 I wired the CYD and the MAX98357 as shown in the table:
 
@@ -95,6 +95,7 @@ AutoConnectAP access point is started. Log in here with your cell phone
 and then enter the SSID and password of your router via the web browser 
 at the URL 192.168.4.1. The login data is then saved permanently so that 
 the web radio connects automatically in future.
+![img3](images/AutoConnect.png)
 
 ### Software 
 I use the **LovyanGFX** library for programming graphical elements. I 
