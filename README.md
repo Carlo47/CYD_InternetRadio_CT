@@ -94,7 +94,7 @@ When the web radio is put into operation for the first time, the
 AutoConnectAP access point is started. Log in here with your cell phone 
 and then enter the SSID and password of your router via the web browser 
 at the URL 192.168.4.1. The login data is then saved permanently so that 
-the web radio connects automatically in future.
+the web radio connects automatically in future.<br />
 ![img3](images/AutoConnect.png)
 
 ### Software 
