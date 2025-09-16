@@ -104,7 +104,7 @@ them in the UiComponents library. For the audio functions, I planned
 to use Phil Schatzmann's **AudioTools**. However, I encountered problems 
 with both libraries, namely the following:
 
-- The LovyanGFX calls the deprecated function<br /> 
+- The LovyanGFX calls the unsupported function<br /> 
 *gpio_hal_iomux_func_sel(GPIO_PIN_MUX_REG[pin], PIN_FUNC_GPIO)*<br /> 
 which i had to replace with<br /> 
 *gpio_iomux_out(pin, PIN_FUNC_GPIO, false)*<br />
