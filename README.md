@@ -98,21 +98,11 @@ the web radio connects automatically in future.<br />
 ![img3](images/AutoConnect.png)
 
 ### Software 
-I use the **LovyanGFX** library for programming graphical elements. I 
+I use the **LovyanGFX V1.2.24** library for programming graphical elements. I 
 programmed some components for the user interface myself and compiled 
-them in the UiComponents library. For the audio functions, I planned 
-to use Phil Schatzmann's **AudioTools**. However, I encountered problems 
-with both libraries, namely the following:
+them in the UiComponents library. For the audio functions, I used 
+Phil Schatzmann's **AudioTools V1.2.5**. 
 
-- The LovyanGFX calls the deprecated function<br /> 
-*gpio_hal_iomux_func_sel(GPIO_PIN_MUX_REG[pin], PIN_FUNC_GPIO)*<br /> 
-which i had to replace with<br /> 
-*gpio_iomux_out(pin, PIN_FUNC_GPIO, false)*<br />
-The file in question, Bus_RGB.cpp, is located in my file hierarchy 
-in this path<br /> 
-..\.pio\libdeps\esp32-8048S043C\LovyanGFX\src\lgfx\v1\platforms\esp32s3\Bus_RGB.cpp line 98
-- The AudioTools require Arduino-ESP32 Core version 3.x, so I had to update 
-my Platformio programming environment. To do this, I downloaded the 
-Platformio extension **pioarduino** and added this line to platformio.ini 
-**platform** = https://github.com/pioarduino/platform-espressif32/releases/download/stable/platform-espressif32.zip. 
+These libraries are still under development, so my code may need to be 
+adapted to newer versions.
 

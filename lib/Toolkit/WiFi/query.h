@@ -104,8 +104,5 @@ String query0 = R"rawliteral(
           <button type="submit">Connect</button> 
       </form>
   </div>
-  <script>
-
-  </script>
 </body>
 </html>)rawliteral";
